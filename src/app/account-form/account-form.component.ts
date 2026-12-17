@@ -22,8 +22,8 @@ export class AccountFormComponent implements OnInit {
 
   ngOnInit(): void {  
     this.accountForm=this.formBuilder.group({
-      lastname:[null, [Validators.required]],
-      firstname:[null, [Validators.required]],
+      lastName:[null, [Validators.required]],
+      firstName:[null, [Validators.required]],
       birthdate:[null, [Validators.required]],
       email:[null, [Validators.required, Validators.email, Validators.pattern(this.RegexEmail)]],
       password:[null, [Validators.required, Validators.minLength(8), Validators.pattern(this.RegexPassword)]],
